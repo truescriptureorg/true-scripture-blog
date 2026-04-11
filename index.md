@@ -3,13 +3,9 @@ title: Home
 layout: home
 ---
 
-# Welcome to True Scripture Q&A
+# Welcome to True Scripture
 
-This site provides Biblical answers to your questions. Explore the categories on the left to find detailed articles and references.
+Please select your language to read the article:
 
----
-
-### Popular Categories
-* [Questions about God](#)
-* [Questions about Jesus Christ](#)
-* [Questions about the Holy Spirit](#)
+* [English](english)
+* [தமிழ் (Tamil)](tamil)
